@@ -1,0 +1,41 @@
+/* Scoped Blueprint Theme Variables */
+.blueprint-theme {
+  --bp-bg: #F8FAFC;
+  --bp-text-dark: #0F172A;
+  --bp-text-muted: #64748B;
+  --bp-accent: #3B82F6;
+  --bp-accent-light: #EFF6FF;
+  --bp-glass-bg: rgba(255, 255, 255, 0.7);
+  --bp-glass-border: rgba(0, 0, 0, 0.05);
+
+  background-color: var(--bp-bg);
+  color: var(--bp-text-dark);
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* We will reset link and button styles inside this theme only */
+.blueprint-theme a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.blueprint-theme button {
+  font-family: inherit;
+}
+
+/* Background Dot Pattern */
+.blueprint-theme .dot-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  background-image: radial-gradient(var(--bp-text-muted) 1px, transparent 1px);
+  background-size: 24px 24px;
+  opacity: 0.15;
+  pointer-events: none;
+}
