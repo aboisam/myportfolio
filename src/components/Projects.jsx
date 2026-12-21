@@ -2,12 +2,12 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { HiPlus } from 'react-icons/hi2';
 import { FiExternalLink, FiGithub } from 'react-icons/fi';
-import devshelfImg from '/assets/images/devshelf-preview.svg';
-import novatechImg from '/assets/images/novatech-preview.svg';
-import oldfImg from '/assets/images/oldf-preview.svg';
-import emsImg from '/assets/images/ems-preview.svg';
-import peterpanImg from '/assets/images/peterpan-preview.svg';
-import petrotrackImg from '/assets/images/petrotrack-preview.svg';
+import devshelfImg from '../../assets/images/devshelf-preview.svg';
+import novatechImg from '../../assets/images/novatech-preview.svg';
+import oldfImg from '../../assets/images/oldf-preview.svg';
+import emsImg from '../../assets/images/ems-preview.svg';
+import peterpanImg from '../../assets/images/peterpan-preview.svg';
+import petrotrackImg from '../../assets/images/petrotrack-preview.svg';
 import './Projects.css';
 
 const projects = [

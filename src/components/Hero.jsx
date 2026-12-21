@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { HiArrowDown } from 'react-icons/hi2';
 import { FiExternalLink, FiGithub } from 'react-icons/fi';
-import portrait from '/assets/images/aboi-portrait.jpg';
+import portrait from '../../assets/images/aboi-portrait.jpg';
 import './Hero.css';
 
 const badges = [
