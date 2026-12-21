@@ -32,7 +32,7 @@ A responsive React portfolio built with Vite and Framer Motion, structured aroun
 - **Framework:** React 19 + Vite 8
 - **Animation & Icons:** Framer Motion, React Icons
 - **Styling:** CSS3 Custom Properties, Glassmorphism, Dark Theme
-- **Deployment:** Ready for Netlify (`netlify.toml`) or Vercel
+- **Deployment:** Ready for GitHub Pages (`npm run deploy`), Vercel, or Netlify (`netlify.toml`)
 
 ## Running Locally
 
@@ -43,11 +43,14 @@ npm run dev
 
 Open `http://localhost:5173` in your browser.
 
-## Production Build
+## Production Build & Deploy
 
 ```bash
 npm run build
 npm run preview
+
+# Deploy dist/ to GitHub Pages (gh-pages branch)
+npm run deploy
 ```
 
 ## Contact
