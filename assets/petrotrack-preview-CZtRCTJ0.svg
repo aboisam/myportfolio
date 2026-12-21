@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="'Segoe UI', Arial, sans-serif">
+  <defs>
+    <linearGradient id="ptbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0f18"/>
+      <stop offset="100%" stop-color="#111622"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00e5ff"/>
+    </marker>
+    <pattern id="ptgrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="url(#ptbg)"/>
+  <rect width="1280" height="720" fill="url(#ptgrid)"/>
+
+  <rect x="96" y="76" width="248" height="32" rx="16" fill="#ffb300" fill-opacity="0.16" stroke="#ffb300" stroke-opacity="0.45"/>
+  <text x="220" y="96" text-anchor="middle" font-size="12" fill="#ffb300" font-family="Consolas, monospace" font-weight="700">ARCHITECTURE BLUEPRINT</text>
+  <text x="96" y="156" font-size="40" fill="#f8fafc" font-weight="800">PetroTrack System Flow</text>
+  <text x="96" y="190" font-size="16" fill="#94a3b8">Planned decoupled API architecture for Oil &amp; Gas well production tracking</text>
+
+  <!-- Architecture Nodes -->
+  <g>
+    <!-- Vue Client -->
+    <rect x="96" y="274" width="196" height="148" rx="14" fill="#132234" stroke="#42b883" stroke-width="2"/>
+    <text x="194" y="314" text-anchor="middle" font-size="12" fill="#42b883" font-family="Consolas, monospace">FRONTEND</text>
+    <text x="194" y="348" text-anchor="middle" font-size="22" fill="#f8fafc" font-weight="700">Vue.js SPA</text>
+    <text x="194" y="378" text-anchor="middle" font-size="12" fill="#94a3b8">JSON Client</text>
+    <text x="194" y="398" text-anchor="middle" font-size="12" fill="#94a3b8">CORS Enabled</text>
+
+    <!-- Arrow 1 -->
+    <line x1="294" y1="348" x2="346" y2="348" stroke="#00e5ff" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <!-- URL Router / JWT -->
+    <rect x="352" y="274" width="196" height="148" rx="14" fill="#132234" stroke="#00e5ff" stroke-opacity="0.6" stroke-width="2"/>
+    <text x="450" y="314" text-anchor="middle" font-size="12" fill="#00e5ff" font-family="Consolas, monospace">GATEWAY</text>
+    <text x="450" y="348" text-anchor="middle" font-size="22" fill="#f8fafc" font-weight="700">DRF + JWT</text>
+    <text x="450" y="378" text-anchor="middle" font-size="12" fill="#94a3b8">urls.py · SimpleJWT</text>
+    <text x="450" y="398" text-anchor="middle" font-size="12" fill="#94a3b8">GET /api/wells/</text>
+
+    <!-- Arrow 2 -->
+    <line x1="550" y1="348" x2="602" y2="348" stroke="#00e5ff" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <!-- Views & Serializers -->
+    <rect x="608" y="274" width="212" height="148" rx="14" fill="#132234" stroke="#ffb300" stroke-opacity="0.6" stroke-width="2"/>
+    <text x="714" y="314" text-anchor="middle" font-size="12" fill="#ffb300" font-family="Consolas, monospace">SERVICE LAYER</text>
+    <text x="714" y="348" text-anchor="middle" font-size="20" fill="#f8fafc" font-weight="700">Views + Serializers</text>
+    <text x="714" y="378" text-anchor="middle" font-size="12" fill="#94a3b8">Auth · Business Rules</text>
+    <text x="714" y="398" text-anchor="middle" font-size="12" fill="#94a3b8">Underperformance Alerts</text>
+
+    <!-- Arrow 3 -->
+    <line x1="822" y1="348" x2="874" y2="348" stroke="#00e5ff" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <!-- Models & DB -->
+    <rect x="880" y="274" width="304" height="148" rx="14" fill="#132234" stroke="#818cf8" stroke-opacity="0.7" stroke-width="2"/>
+    <text x="1032" y="314" text-anchor="middle" font-size="12" fill="#a5b4fc" font-family="Consolas, monospace">DATA LAYER</text>
+    <text x="1032" y="348" text-anchor="middle" font-size="22" fill="#f8fafc" font-weight="700">Django ORM + DB</text>
+    <text x="1032" y="378" text-anchor="middle" font-size="12" fill="#94a3b8">Well · Active Status · Daily Barrels</text>
+    <text x="1032" y="398" text-anchor="middle" font-size="12" fill="#94a3b8">Python Classes → SQL Tables</text>
+  </g>
+
+  <!-- Sprint status bar -->
+  <rect x="96" y="486" width="1088" height="136" rx="14" fill="#111927" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="128" y="524" font-size="13" fill="#00e5ff" font-family="Consolas, monospace">STATUS: DESIGN &amp; SPRINT ROADMAP PUBLISHED ON GITHUB</text>
+  <text x="128" y="562" font-size="16" fill="#cbd5e1">Documents end-to-end progression: Python OOP domain models → Django REST Framework API → SimpleJWT security → Vue client integration.</text>
+  <text x="128" y="594" font-size="13" fill="#64748b" font-family="Consolas, monospace">github.com/aboisam/petrotrack</text>
+</svg>

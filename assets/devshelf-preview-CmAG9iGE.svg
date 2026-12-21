@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="'Segoe UI', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b101b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="20%" cy="15%" r="50%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="85%" cy="85%" r="50%">
+      <stop offset="0%" stop-color="#ffb300" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffb300" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <rect width="1280" height="720" fill="url(#glow1)"/>
+  <rect width="1280" height="720" fill="url(#glow2)"/>
+
+  <!-- App window -->
+  <rect x="96" y="76" width="1088" height="568" rx="18" fill="#111827" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2"/>
+  <rect x="96" y="76" width="1088" height="48" rx="18" fill="#0d1320"/>
+  <rect x="96" y="106" width="1088" height="18" fill="#0d1320"/>
+  <line x1="96" y1="124" x2="1184" y2="124" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="128" cy="100" r="6" fill="#ff5f57"/>
+  <circle cx="148" cy="100" r="6" fill="#febc2e"/>
+  <circle cx="168" cy="100" r="6" fill="#28c840"/>
+  <rect x="340" y="88" width="600" height="24" rx="12" fill="#1e293b"/>
+  <text x="640" y="104" text-anchor="middle" font-size="13" fill="#94a3b8" font-family="Consolas, monospace">devshelf-phi.vercel.app/dashboard</text>
+  <rect x="1056" y="88" width="104" height="24" rx="12" fill="#00e5ff" fill-opacity="0.14" stroke="#00e5ff" stroke-opacity="0.4"/>
+  <text x="1108" y="104" text-anchor="middle" font-size="11" fill="#00e5ff" font-weight="700">JWT AUTH</text>
+
+  <!-- Sidebar -->
+  <rect x="96" y="124" width="220" height="520" fill="#0e1422"/>
+  <line x1="316" y1="124" x2="316" y2="644" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="128" y="172" font-size="22" fill="#f8fafc" font-weight="800">Dev<tspan fill="#00e5ff">Shelf</tspan></text>
+  <text x="128" y="192" font-size="11" fill="#64748b" font-family="Consolas, monospace">developer workspace</text>
+
+  <rect x="116" y="220" width="180" height="40" rx="8" fill="#00e5ff" fill-opacity="0.12" stroke="#00e5ff" stroke-opacity="0.3"/>
+  <text x="142" y="245" font-size="14" fill="#00e5ff" font-weight="600">Dashboard</text>
+  <text x="142" y="294" font-size="14" fill="#94a3b8">Code Snippets</text>
+  <text x="142" y="340" font-size="14" fill="#94a3b8">Bookmarks</text>
+  <text x="142" y="386" font-size="14" fill="#94a3b8">Dev Tasks</text>
+  <text x="142" y="432" font-size="14" fill="#94a3b8">Profile</text>
+
+  <rect x="116" y="544" width="180" height="72" rx="10" fill="#172033" stroke="#ffffff" stroke-opacity="0.07"/>
+  <text x="132" y="570" font-size="11" fill="#64748b" font-family="Consolas, monospace">BACKEND API</text>
+  <text x="132" y="592" font-size="13" fill="#ffb300" font-weight="700">ASP.NET Core .NET 10</text>
+  <text x="132" y="608" font-size="10" fill="#94a3b8">EF Core · BCrypt · SQLite</text>
+
+  <!-- Main dashboard -->
+  <text x="356" y="176" font-size="24" fill="#f8fafc" font-weight="700">Workspace Overview</text>
+  <text x="356" y="198" font-size="13" fill="#64748b">GET /api/dashboard/stats · React 19 + Router v7 + Axios</text>
+
+  <!-- Stat cards -->
+  <g>
+    <rect x="356" y="220" width="248" height="106" rx="12" fill="#162033" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="380" y="254" font-size="12" fill="#94a3b8" font-family="Consolas, monospace">SNIPPETS API</text>
+    <text x="380" y="286" font-size="22" fill="#00e5ff" font-weight="700">/api/snippets</text>
+    <text x="380" y="308" font-size="12" fill="#64748b">GET · POST · PUT · DELETE</text>
+
+    <rect x="624" y="220" width="248" height="106" rx="12" fill="#162033" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="648" y="254" font-size="12" fill="#94a3b8" font-family="Consolas, monospace">RESOURCES API</text>
+    <text x="648" y="286" font-size="22" fill="#f8fafc" font-weight="700">/api/resources</text>
+    <text x="648" y="308" font-size="12" fill="#64748b">Bookmarks CRUD + Filtering</text>
+
+    <rect x="892" y="220" width="252" height="106" rx="12" fill="#162033" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="916" y="254" font-size="12" fill="#94a3b8" font-family="Consolas, monospace">TASKS API</text>
+    <text x="916" y="286" font-size="22" fill="#ffb300" font-weight="700">/api/tasks</text>
+    <text x="916" y="308" font-size="12" fill="#64748b">CRUD + PATCH Status</text>
+  </g>
+
+  <!-- Code snippet panel -->
+  <rect x="356" y="352" width="448" height="264" rx="12" fill="#0c1220" stroke="#00e5ff" stroke-opacity="0.22"/>
+  <text x="380" y="384" font-size="12" fill="#00e5ff" font-family="Consolas, monospace">// Protected API client (Axios + JWT)</text>
+  <text x="380" y="420" font-size="14" fill="#c084fc" font-family="Consolas, monospace">const <tspan fill="#f8fafc">api</tspan> = axios.<tspan fill="#38bdf8">create</tspan>({</text>
+  <text x="400" y="446" font-size="14" fill="#94a3b8" font-family="Consolas, monospace">baseURL: <tspan fill="#86efac">import.meta.env.VITE_API_URL</tspan></text>
+  <text x="380" y="472" font-size="14" fill="#c084fc" font-family="Consolas, monospace">});</text>
+  <text x="380" y="510" font-size="14" fill="#c084fc" font-family="Consolas, monospace">api.interceptors.request.<tspan fill="#38bdf8">use</tspan>((cfg) =&gt; {</text>
+  <text x="400" y="536" font-size="14" fill="#94a3b8" font-family="Consolas, monospace">cfg.headers.Authorization =</text>
+  <text x="420" y="562" font-size="14" fill="#86efac" font-family="Consolas, monospace">`Bearer ${token}`<tspan fill="#94a3b8">;</tspan></text>
+  <text x="400" y="588" font-size="14" fill="#c084fc" font-family="Consolas, monospace">return <tspan fill="#f8fafc">cfg</tspan>;</text>
+  <text x="380" y="606" font-size="14" fill="#c084fc" font-family="Consolas, monospace">});</text>
+
+  <!-- Tasks checklist panel -->
+  <rect x="824" y="352" width="320" height="264" rx="12" fill="#162033" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="848" y="384" font-size="13" fill="#f8fafc" font-weight="700">Core Modules Shipped</text>
+  <g font-size="13" fill="#cbd5e1">
+    <rect x="848" y="408" width="16" height="16" rx="4" fill="#00e5ff" fill-opacity="0.2" stroke="#00e5ff"/>
+    <text x="876" y="421">Register &amp; Login (JWT)</text>
+    <rect x="848" y="446" width="16" height="16" rx="4" fill="#00e5ff" fill-opacity="0.2" stroke="#00e5ff"/>
+    <text x="876" y="459">Auth Context &amp; Guards</text>
+    <rect x="848" y="484" width="16" height="16" rx="4" fill="#00e5ff" fill-opacity="0.2" stroke="#00e5ff"/>
+    <text x="876" y="497">Snippets &amp; Resources CRUD</text>
+    <rect x="848" y="522" width="16" height="16" rx="4" fill="#00e5ff" fill-opacity="0.2" stroke="#00e5ff"/>
+    <text x="876" y="535">DevTasks Status Toggle</text>
+    <rect x="848" y="560" width="16" height="16" rx="4" fill="#ffb300" fill-opacity="0.2" stroke="#ffb300"/>
+    <text x="876" y="573">Live on Vercel (Frontend)</text>
+  </g>
+</svg>
