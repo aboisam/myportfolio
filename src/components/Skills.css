@@ -1,0 +1,97 @@
+/* ============================================
+   SKILLS SECTION
+   ============================================ */
+
+.skills__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-lg);
+  margin-top: var(--space-2xl);
+}
+
+.skill-group {
+  padding: var(--space-xl);
+}
+
+.skill-group__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  margin-bottom: var(--space-lg);
+}
+
+.skill-group__icon--backend {
+  background: var(--accent-cyan-dim);
+  color: var(--accent-cyan);
+}
+
+.skill-group__icon--frontend {
+  background: var(--accent-amber-dim);
+  color: var(--accent-amber);
+}
+
+.skill-group__icon--tools {
+  background: rgba(168, 85, 247, 0.15);
+  color: #a855f7;
+}
+
+.skill-group__icon--qa {
+  background: rgba(251, 113, 133, 0.15);
+  color: #fb7185;
+}
+
+.skill-group__icon--core {
+  background: rgba(34, 197, 94, 0.15);
+  color: #22c55e;
+}
+
+.skill-group__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+  margin-bottom: var(--space-lg);
+}
+
+.skill-group__pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.skill-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4rem 0.9rem;
+  font-size: var(--fs-xs);
+  font-family: var(--font-body);
+  color: var(--text-secondary);
+  background: var(--bg-glass);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-full);
+  transition: all var(--transition-base);
+  letter-spacing: 0.3px;
+}
+
+.skill-pill:hover {
+  background: var(--bg-glass-hover);
+  border-color: var(--border-medium);
+  color: var(--text-primary);
+  transform: translateY(-2px);
+}
+
+.skill-pill--highlight {
+  color: var(--accent-cyan);
+  border-color: rgba(0, 229, 255, 0.15);
+  background: var(--accent-cyan-dim);
+}
+
+@media (max-width: 768px) {
+  .skills__grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="'Segoe UI', Arial, sans-serif">
+  <defs>
+    <linearGradient id="ntbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#081326"/>
+      <stop offset="100%" stop-color="#0c1b33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#2d7ff9"/>
+    </linearGradient>
+    <pattern id="ntgrid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="url(#ntbg)"/>
+  <rect width="1280" height="720" fill="url(#ntgrid)"/>
+
+  <!-- Desktop Browser Frame -->
+  <rect x="76" y="74" width="900" height="572" rx="16" fill="#0d192e" stroke="#2d7ff9" stroke-opacity="0.35" stroke-width="2"/>
+  <rect x="76" y="74" width="900" height="44" rx="16" fill="#0a1426"/>
+  <rect x="76" y="100" width="900" height="18" fill="#0a1426"/>
+  <circle cx="106" cy="96" r="6" fill="#ff5f57"/>
+  <circle cx="126" cy="96" r="6" fill="#febc2e"/>
+  <circle cx="146" cy="96" r="6" fill="#28c840"/>
+  <rect x="260" y="85" width="520" height="22" rx="11" fill="#172844"/>
+  <text x="520" y="100" text-anchor="middle" font-size="12" fill="#93c5fd" font-family="Consolas, monospace">novatech-nine.vercel.app</text>
+
+  <!-- Site Header -->
+  <text x="120" y="164" font-size="20" fill="#f8fafc" font-weight="800">Nova<tspan fill="#2d7ff9">Tech</tspan></text>
+  <g font-size="13" fill="#94a3b8">
+    <text x="480" y="163" fill="#00e5ff" font-weight="600">Home</text>
+    <text x="546" y="163">About</text>
+    <text x="614" y="163">Services</text>
+    <text x="698" y="163">Portfolio</text>
+    <text x="782" y="163">Contact</text>
+  </g>
+  <line x1="112" y1="184" x2="940" y2="184" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <!-- Hero inside browser -->
+  <rect x="120" y="218" width="210" height="26" rx="13" fill="#2d7ff9" fill-opacity="0.18" stroke="#2d7ff9" stroke-opacity="0.4"/>
+  <text x="225" y="236" text-anchor="middle" font-size="11" fill="#93c5fd" font-weight="700">ZERO FRAMEWORKS · PURE WEB</text>
+  <text x="120" y="294" font-size="38" fill="#f8fafc" font-weight="800">Empowering Africa&apos;s</text>
+  <text x="120" y="340" font-size="38" fill="url(#accent)" font-weight="800">Digital Future.</text>
+  <text x="120" y="378" font-size="15" fill="#94a3b8">5 responsive pages · custom CSS design tokens · ES6+ interactivity</text>
+
+  <!-- Feature pills -->
+  <g font-size="12" font-family="Consolas, monospace">
+    <rect x="120" y="408" width="164" height="32" rx="6" fill="#152642" stroke="#00e5ff" stroke-opacity="0.28"/>
+    <text x="202" y="429" text-anchor="middle" fill="#00e5ff">CSS Grid + Flex</text>
+    <rect x="298" y="408" width="164" height="32" rx="6" fill="#152642" stroke="#2d7ff9" stroke-opacity="0.35"/>
+    <text x="380" y="429" text-anchor="middle" fill="#93c5fd">Accordion + ARIA</text>
+    <rect x="476" y="408" width="184" height="32" rx="6" fill="#152642" stroke="#ffb300" stroke-opacity="0.3"/>
+    <text x="568" y="429" text-anchor="middle" fill="#ffb300">Filter + Validation</text>
+  </g>
+
+  <!-- Service Cards -->
+  <rect x="120" y="472" width="248" height="132" rx="12" fill="#12223b" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="142" y="506" font-size="13" fill="#00e5ff" font-family="Consolas, monospace">01 · index.html</text>
+  <text x="142" y="534" font-size="17" fill="#f8fafc" font-weight="700">Animated Hero</text>
+  <text x="142" y="560" font-size="12" fill="#94a3b8">IntersectionObserver</text>
+  <text x="142" y="578" font-size="12" fill="#94a3b8">count-up stats &amp; nav spy</text>
+
+  <rect x="392" y="472" width="248" height="132" rx="12" fill="#12223b" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="414" y="506" font-size="13" fill="#2d7ff9" font-family="Consolas, monospace">02 · services.html</text>
+  <text x="414" y="534" font-size="17" fill="#f8fafc" font-weight="700">Event Delegation</text>
+  <text x="414" y="560" font-size="12" fill="#94a3b8">Expandable accordion</text>
+  <text x="414" y="578" font-size="12" fill="#94a3b8">with aria-expanded sync</text>
+
+  <rect x="664" y="472" width="272" height="132" rx="12" fill="#12223b" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="686" y="506" font-size="13" fill="#ffb300" font-family="Consolas, monospace">03 · contact.html</text>
+  <text x="686" y="534" font-size="17" fill="#f8fafc" font-weight="700">Regex Validation</text>
+  <text x="686" y="560" font-size="12" fill="#94a3b8">Inline errors clear live</text>
+  <text x="686" y="578" font-size="12" fill="#94a3b8">plus accessible mobile nav</text>
+
+  <!-- Mobile preview inset -->
+  <rect x="928" y="182" width="276" height="476" rx="28" fill="#091323" stroke="#00e5ff" stroke-opacity="0.45" stroke-width="2.5"/>
+  <rect x="1028" y="198" width="76" height="8" rx="4" fill="#1e293b"/>
+  <text x="960" y="246" font-size="15" fill="#f8fafc" font-weight="800">Nova<tspan fill="#00e5ff">Tech</tspan></text>
+  <line x1="1142" y1="234" x2="1170" y2="234" stroke="#00e5ff" stroke-width="2.5"/>
+  <line x1="1142" y1="242" x2="1170" y2="242" stroke="#00e5ff" stroke-width="2.5"/>
+  <line x1="1142" y1="250" x2="1170" y2="250" stroke="#00e5ff" stroke-width="2.5"/>
+  <text x="960" y="294" font-size="11" fill="#00e5ff" font-family="Consolas, monospace">5 BREAKPOINTS</text>
+  <text x="960" y="324" font-size="22" fill="#f8fafc" font-weight="700">Mobile-First</text>
+  <text x="960" y="350" font-size="22" fill="#f8fafc" font-weight="700">Responsive UI</text>
+  <rect x="960" y="378" width="212" height="54" rx="10" fill="#12223b" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="978" y="402" font-size="12" fill="#f8fafc" font-weight="600">Portfolio Filter</text>
+  <text x="978" y="420" font-size="11" fill="#64748b">data-filter category toggle</text>
+  <rect x="960" y="446" width="212" height="54" rx="10" fill="#12223b" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="978" y="470" font-size="12" fill="#f8fafc" font-weight="600">Keyboard Support</text>
+  <text x="978" y="488" font-size="11" fill="#64748b">Escape &amp; click-outside close</text>
+  <rect x="960" y="514" width="212" height="54" rx="10" fill="#12223b" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="978" y="538" font-size="12" fill="#f8fafc" font-weight="600">Guarded Modular JS</text>
+  <text x="978" y="556" font-size="11" fill="#64748b">Safe DOM checks per page</text>
+  <rect x="960" y="592" width="212" height="36" rx="18" fill="url(#accent)"/>
+  <text x="1066" y="615" text-anchor="middle" font-size="13" fill="#081326" font-weight="700">Live on Vercel</text>
+</svg>

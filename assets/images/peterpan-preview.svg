@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="'Segoe UI', Arial, sans-serif">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#110f1a"/>
+      <stop offset="100%" stop-color="#0d1420"/>
+    </linearGradient>
+    <radialGradient id="pglow" cx="75%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#ffb300" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffb300" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pgrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.03"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="url(#pbg)"/>
+  <rect width="1280" height="720" fill="url(#pgrid)"/>
+  <rect width="1280" height="720" fill="url(#pglow)"/>
+
+  <!-- Header -->
+  <text x="96" y="132" font-size="14" fill="#ffb300" font-family="Consolas, monospace" letter-spacing="2">PETERPAN IT SOLUTIONS · 2022 – PRESENT</text>
+  <text x="96" y="182" font-size="40" fill="#f8fafc" font-weight="800">Client Web &amp; E-Commerce Delivery</text>
+  <text x="96" y="218" font-size="17" fill="#94a3b8">End-to-end builds from design prototype to cross-browser production launch</text>
+
+  <!-- 3 Pillar Cards -->
+  <g>
+    <rect x="96" y="274" width="336" height="310" rx="16" fill="#151c2c" stroke="#00e5ff" stroke-opacity="0.28"/>
+    <text x="128" y="324" font-size="13" fill="#00e5ff" font-family="Consolas, monospace">01 · FRONTEND BUILDS</text>
+    <text x="128" y="362" font-size="24" fill="#f8fafc" font-weight="700">Custom Sites</text>
+    <text x="128" y="406" font-size="14" fill="#cbd5e1">• HTML5, CSS3, SASS &amp; JS</text>
+    <text x="128" y="438" font-size="14" fill="#cbd5e1">• Prototype-to-code fidelity</text>
+    <text x="128" y="470" font-size="14" fill="#cbd5e1">• Cross-browser verified</text>
+    <text x="128" y="502" font-size="14" fill="#cbd5e1">• Independent &amp; team delivery</text>
+    <rect x="128" y="532" width="128" height="28" rx="14" fill="#00e5ff" fill-opacity="0.12"/>
+    <text x="192" y="550" text-anchor="middle" font-size="11" fill="#00e5ff" font-weight="700">Chrome · Edge · FF</text>
+
+    <rect x="472" y="274" width="336" height="310" rx="16" fill="#151c2c" stroke="#ffb300" stroke-opacity="0.28"/>
+    <text x="504" y="324" font-size="13" fill="#ffb300" font-family="Consolas, monospace">02 · CMS &amp; STOREFRONTS</text>
+    <text x="504" y="362" font-size="24" fill="#f8fafc" font-weight="700">E-Commerce</text>
+    <text x="504" y="406" font-size="14" fill="#cbd5e1">• WordPress &amp; Elementor</text>
+    <text x="504" y="438" font-size="14" fill="#cbd5e1">• Responsive client stores</text>
+    <text x="504" y="470" font-size="14" fill="#cbd5e1">• Brand-consistent UI</text>
+    <text x="504" y="502" font-size="14" fill="#cbd5e1">• Requirements to handoff</text>
+    <rect x="504" y="532" width="136" height="28" rx="14" fill="#ffb300" fill-opacity="0.12"/>
+    <text x="572" y="550" text-anchor="middle" font-size="11" fill="#ffb300" font-weight="700">Client Ready UI</text>
+
+    <rect x="848" y="274" width="336" height="310" rx="16" fill="#151c2c" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="880" y="324" font-size="13" fill="#94a3b8" font-family="Consolas, monospace">03 · OPS &amp; ENGINEERING</text>
+    <text x="880" y="362" font-size="24" fill="#f8fafc" font-weight="700">Systems Base</text>
+    <text x="880" y="406" font-size="14" fill="#cbd5e1">• Root cause analysis</text>
+    <text x="880" y="438" font-size="14" fill="#cbd5e1">• Pre-deploy QA &amp; config</text>
+    <text x="880" y="470" font-size="14" fill="#cbd5e1">• Technical documentation</text>
+    <text x="880" y="502" font-size="14" fill="#cbd5e1">• Network troubleshooting</text>
+    <rect x="880" y="532" width="136" height="28" rx="14" fill="#ffffff" fill-opacity="0.08"/>
+    <text x="948" y="550" text-anchor="middle" font-size="11" fill="#cbd5e1" font-weight="700">2017–2021 Prior</text>
+  </g>
+</svg>
