@@ -75,7 +75,7 @@ export default function Contact() {
               </a>
 
               <a
-                href="https://www.linkedin.com/in/sam-aboi"
+                href="https://www.linkedin.com/in/samaboi"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="glass-card contact__channel"
