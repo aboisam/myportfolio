@@ -75,7 +75,7 @@ export default function Contact() {
               </a>
 
               <a
-                href="https://www.linkedin.com/in/samaboi"
+                href="https://www.linkedin.com/in/samaboi/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="glass-card contact__channel"
@@ -85,7 +85,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <div className="contact__channel-label">LinkedIn</div>
-                  <div className="contact__channel-value">linkedin.com/in/sam-aboi</div>
+                  <div className="contact__channel-value">linkedin.com/in/samaboi</div>
                 </div>
               </a>
 

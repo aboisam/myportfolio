@@ -25,7 +25,7 @@ export default function Footer() {
               <FiGithub /> GitHub
             </a>
             <a
-              href="https://www.linkedin.com/in/samaboi"
+              href="https://www.linkedin.com/in/samaboi/"
               target="_blank"
               rel="noopener noreferrer"
               className="footer__link"

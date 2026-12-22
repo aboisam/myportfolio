@@ -57,5 +57,5 @@ npm run deploy
 
 **Aboi Samson Aboi**
 - Email: [aboisam53@gmail.com](mailto:aboisam53@gmail.com)
-- LinkedIn: [linkedin.com/in/sam-aboi](https://www.linkedin.com/in/sam-aboi)
+- LinkedIn: [linkedin.com/in/samaboi](https://www.linkedin.com/in/samaboi/)
 - GitHub: [github.com/aboisam](https://github.com/aboisam)
